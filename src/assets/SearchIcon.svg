@@ -1,0 +1,30 @@
+<svg width="64" height="64" viewBox="0 0 64 64" fill="none" xmlns="http://www.w3.org/2000/svg">
+<g filter="url(#filter0_d_0_1052)">
+<circle cx="30" cy="27" r="21" fill="white"/>
+</g>
+<mask id="mask0_0_1052" style="mask-type:luminance" maskUnits="userSpaceOnUse" x="20" y="17" width="20" height="20">
+<path fill-rule="evenodd" clip-rule="evenodd" d="M20 17H39.4768V36.477H20V17Z" fill="white"/>
+</mask>
+<g mask="url(#mask0_0_1052)">
+<path fill-rule="evenodd" clip-rule="evenodd" d="M29.7388 18.5C25.1958 18.5 21.4998 22.195 21.4998 26.738C21.4998 31.281 25.1958 34.977 29.7388 34.977C34.2808 34.977 37.9768 31.281 37.9768 26.738C37.9768 22.195 34.2808 18.5 29.7388 18.5ZM29.7388 36.477C24.3688 36.477 19.9998 32.108 19.9998 26.738C19.9998 21.368 24.3688 17 29.7388 17C35.1088 17 39.4768 21.368 39.4768 26.738C39.4768 32.108 35.1088 36.477 29.7388 36.477Z" fill="#0061E0"/>
+</g>
+<mask id="mask1_0_1052" style="mask-type:luminance" maskUnits="userSpaceOnUse" x="35" y="32" width="6" height="6">
+<path fill-rule="evenodd" clip-rule="evenodd" d="M35.2399 32.707H40.264V37.7218H35.2399V32.707Z" fill="white"/>
+</mask>
+<g mask="url(#mask1_0_1052)">
+<path fill-rule="evenodd" clip-rule="evenodd" d="M39.5142 37.7218C39.3232 37.7218 39.1312 37.6488 38.9842 37.5028L35.4602 33.9888C35.1672 33.6958 35.1662 33.2208 35.4592 32.9278C35.7512 32.6328 36.2262 32.6348 36.5202 32.9258L40.0442 36.4408C40.3372 36.7338 40.3382 37.2078 40.0452 37.5008C39.8992 37.6488 39.7062 37.7218 39.5142 37.7218Z" fill="#0061E0"/>
+</g>
+<defs>
+<filter id="filter0_d_0_1052" x="0" y="0" width="64" height="64" filterUnits="userSpaceOnUse" color-interpolation-filters="sRGB">
+<feFlood flood-opacity="0" result="BackgroundImageFix"/>
+<feColorMatrix in="SourceAlpha" type="matrix" values="0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 127 0" result="hardAlpha"/>
+<feMorphology radius="1" operator="dilate" in="SourceAlpha" result="effect1_dropShadow_0_1052"/>
+<feOffset dx="2" dy="5"/>
+<feGaussianBlur stdDeviation="5"/>
+<feComposite in2="hardAlpha" operator="out"/>
+<feColorMatrix type="matrix" values="0 0 0 0 0.525 0 0 0 0 0.525 0 0 0 0 0.525 0 0 0 0.1 0"/>
+<feBlend mode="normal" in2="BackgroundImageFix" result="effect1_dropShadow_0_1052"/>
+<feBlend mode="normal" in="SourceGraphic" in2="effect1_dropShadow_0_1052" result="shape"/>
+</filter>
+</defs>
+</svg>
