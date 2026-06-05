@@ -2,7 +2,7 @@ import React from 'react'
 import MainLogo from '../assets/mainLogoWhite.png'
 import Facebook from '../assets/Facebook.svg'
 import Google from '../assets/Google.svg'
-import LinkedIn from '../assets/LinkedIn.svg'
+import LinkedIn from '../assets/Linkedin.svg'
 import Twitter from '../assets/Twitter.svg'
 
 const Footer = () => {
